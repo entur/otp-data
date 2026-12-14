@@ -5,6 +5,14 @@
   <artifactId>otp-data</artifactId>
   <version>1.0-SNAPSHOT</version>
 
+  <licenses>
+    <license>
+      <name>EUPL-1.2</name>
+      <url>https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+
 
   <properties>
     <!-- keep list sorted on property name -->

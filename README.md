@@ -47,3 +47,8 @@ Search and delete transit data, osm, config, graph and report files recursively 
 >
 > $ ./otp-clean --help
 >
+
+
+## Licence
+
+This project is licensed under the [European Union Public Licence v. 1.2](LICENSE.txt) (EUPL-1.2).
