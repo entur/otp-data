@@ -3,3 +3,6 @@ travelSearch-results-*.csv
 travelSearch-expected-results-*.csv
 /results
 /norway-513
+/norway-transit-1000/results
+/norway-transit-1000/.merged
+/norway-transit-1000/.setup
